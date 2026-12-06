@@ -1,12 +1,12 @@
 {
-    "version": "0.40.2-beta.0",
+    "version": "0.40.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/manifest-cyber/cli/releases/download/v0.40.2-beta.0/manifest-cli_windows_x86_64.zip",
+            "url": "https://github.com/manifest-cyber/cli/releases/download/v0.40.2/manifest-cli_windows_x86_64.zip",
             "bin": [
                 "manifest-cli.exe"
             ],
-            "hash": "156767f6967eaaff0769d8f84d4dfc6e73ab7573a9dc95e28c9eeede790ac77a"
+            "hash": "8a351defb32865bcbf89693a497ef1f01207bbddf1fe9506c63e0d6f68fec54c"
         }
     },
     "homepage": "https://github.com/manifest-cyber/cli",
